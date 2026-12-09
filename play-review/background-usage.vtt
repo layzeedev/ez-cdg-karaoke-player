@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.500
+The user loads the demo on the karaoke stage and taps Record.
+
+00:00:03.500 --> 00:00:06.500
+Android asks for microphone access. The user allows it while using the app.
+
+00:00:06.500 --> 00:00:13.500
+The performance recorder is active on the stage.
+
+00:00:14.000 --> 00:00:18.000
+The user leaves the stage for Android Settings.
+Capture stops and the service finishes the local MP4.
+
+00:00:18.500 --> 00:00:23.000
+Back on the stage, the app confirms that the performance was saved.
+
+00:00:23.000 --> 00:00:27.500
+The finished demo appears in Recordings.

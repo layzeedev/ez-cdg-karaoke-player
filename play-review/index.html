@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foreground-service demonstration | Ez CD+G Karaoke Player</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header><div class="shell nav">
+    <a class="brand" href="../"><span aria-hidden="true">♪</span>Ez CD+G Karaoke Player</a>
+    <nav aria-label="Site"><a href="../privacy/">Privacy Policy</a><a aria-current="page" href="./">Play review video</a></nav>
+  </div></header>
+  <main class="document review">
+    <h1>Recording and background finalization</h1>
+    <p class="intro">Google Play review demonstration for <code>com.easez.cdg.karaoke.player</code>.</p>
+    <video controls playsinline preload="metadata" aria-label="Demo of user-initiated performance recording and finalization">
+      <source src="background-usage.mp4" type="video/mp4">
+      <track kind="captions" src="background-usage.vtt" srclang="en" label="English" default>
+      <a href="background-usage.mp4">Open the MP4</a>
+    </video>
+    <h2>What the video demonstrates</h2>
+    <ol>
+      <li>The user loads a demo song and taps <strong>Record</strong>.</li>
+      <li>The user leaves the stage. Capture stops, and the foreground service can finish the local MP4.</li>
+      <li>The user returns to the app and finds the saved clip in <strong>Recordings</strong>.</li>
+    </ol>
+    <p>Ongoing background audio or camera capture is not needed. The service is used to finish the media work the user started.</p>
+    <p class="quiet">Footage from a Samsung Galaxy A22 running Android 13. Android 15 and later use the media-processing service type for the same workflow.</p>
+  </main>
+  <footer><div class="shell footer-links"><a href="../">Ez CD+G Karaoke Player</a><a href="../privacy/">Privacy Policy</a></div></footer>
+</body>
+</html>
